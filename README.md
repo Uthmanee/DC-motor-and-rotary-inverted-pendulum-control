@@ -12,6 +12,16 @@ Modeling, system identification, stability analysis, and real-time control of a 
 - **State-Space LQR Balance Control:** Applied optimal state-space feedback control using a Linear Quadratic Regulator (LQR) to stabilize and balance the rotary inverted pendulum around its upright equilibrium.
 - **Hardware-in-the-Loop Integration:** Integrated MATLAB/Simulink models directly with physical **Quanser QUBE-Servo 3** hardware through **QUARC** for sensor interfacing, signal filtering, real-time controller execution, and closed-loop performance evaluation.
 
+## Hardware Demonstrations
+
+| Energy-Based Swing-Up & LQR Balance | Rotary Inverted Pendulum LQR Balance |
+| :---: | :---: |
+| [![Inverted Pendulum Swing-Up and Balance: Energy-Based Controller + LQR](https://i.ytimg.com/vi/SYN6CNNMtn8/hq2.jpg)](https://youtube.com/shorts/SYN6CNNMtn8)<br>[Watch Demo](https://youtube.com/shorts/SYN6CNNMtn8) · [`sp6_pendulum_control/2_swingup_control/`](sp6_pendulum_control/2_swingup_control/) | [![Rotary Inverted Pendulum LQR Balance Control](https://i.ytimg.com/vi/umkD-vorch0/hq2.jpg)](https://youtube.com/shorts/umkD-vorch0)<br>[Watch Demo](https://youtube.com/shorts/umkD-vorch0) · [`sp6_pendulum_control/1b_lqr_control/`](sp6_pendulum_control/1b_lqr_control/) |
+
+| Pendulum Balance Control (PD / PID) | Closed-Loop Disturbance Rejection |
+| :---: | :---: |
+| [![Rotary Inverted Pendulum Balance Control using PID](https://i.ytimg.com/vi/vJSvPw2MSWk/hq2.jpg)](https://youtube.com/shorts/vJSvPw2MSWk)<br>[Watch Demo](https://youtube.com/shorts/vJSvPw2MSWk) · [`sp6_pendulum_control/1a_balance_control/`](sp6_pendulum_control/1a_balance_control/) | [![Disturbance Rejection](https://i.ytimg.com/vi/eT9ebreHIT4/hq2.jpg)](https://youtube.com/shorts/eT9ebreHIT4)<br>[Watch Demo](https://youtube.com/shorts/eT9ebreHIT4) |
+
 ## Repository Structure
 
 | Module | Directory | Focus & Key Files |
@@ -21,7 +31,9 @@ Modeling, system identification, stability analysis, and real-time control of a 
 | **Stability Analysis** | [`sp2_analysis/`](sp2_analysis/) | BIBO stability analysis (`qs3_stability.slx`) and Routh–Hurwitz stability criteria (`qs3_routh_hurwitz.slx`). |
 | **Fundamental Control** | [`sp3_fundamental_control/`](sp3_fundamental_control/) | Proportional position & speed control (`qs3_proportional_position_solved.slx`, `qs3_proportional_speed_solved.slx`, `peak_time_and_overshoot.m`), PD control (`qs3_pd.slx`), and steady-state error analysis (`qs3_sse.slx`). |
 | **Pendulum Modeling** | [`sp5_pendulum_modeling/`](sp5_pendulum_modeling/) | Rotary pendulum equations of motion and state-space modeling (`qs3_pen_ss_model.slx`, `qs3_setup_rotpen_ss_model.m`, `qs3_rotpen_motion_eqn.m`, `qs3_rotpen_ABCD_eqns_down.m`, `qube3_rotpen_param.m`). |
-| **Pendulum Control** | [`sp6_pendulum_control/`](sp6_pendulum_control/) | Upright balance control (`qs3_balance.slx`), LQR state-feedback balancing (`setup_qube3_lqr.m`, `rotpen_ABCD_eqns_ip.m`, `qs3_lqr_ctrl_solved.slx`), and energy-based swing-up with balance transition (`setup_swingup.m`, `qs3_swingup.slx`). |
+| **Pendulum Balance Control (PD/PID)** | [`sp6_pendulum_control/1a_balance_control/`](sp6_pendulum_control/1a_balance_control/) | Upright balance control (`qs3_balance.slx`) — [Demo Video](https://youtube.com/shorts/vJSvPw2MSWk). |
+| **Pendulum LQR Balance Control** | [`sp6_pendulum_control/1b_lqr_control/`](sp6_pendulum_control/1b_lqr_control/) | LQR state-feedback balancing (`setup_qube3_lqr.m`, `rotpen_ABCD_eqns_ip.m`, `qs3_lqr_ctrl_solved.slx`) — [Demo Video](https://youtube.com/shorts/umkD-vorch0). |
+| **Pendulum Swing-Up Control** | [`sp6_pendulum_control/2_swingup_control/`](sp6_pendulum_control/2_swingup_control/) | Energy-based swing-up with transition to LQR balance (`setup_swingup.m`, `qs3_swingup.slx`) — [Demo Video](https://youtube.com/shorts/SYN6CNNMtn8). |
 
 Each lab folder includes its corresponding Quanser application guide (`application_guide_*.pdf`), lab procedure (`lab_procedure_*.pdf`), MATLAB scripts (`.m`/`.mlx`), and Simulink models (`.slx`).
 
