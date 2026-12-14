@@ -11,7 +11,6 @@ Modeling, system identification, stability analysis, and real-time control of a 
 - **Energy-Based Swing-Up Control:** Implemented an energy-based swing-up controller to drive the rotary inverted pendulum from its hanging downward position into its linearized upright operating region (using reference energy `Er = 2 * mp * g * l` and motor torque/pivot acceleration limits).
 - **State-Space LQR Balance Control:** Applied optimal state-space feedback control using a Linear Quadratic Regulator (LQR) to stabilize and balance the rotary inverted pendulum around its upright equilibrium.
 - **Hardware-in-the-Loop Integration:** Integrated MATLAB/Simulink models directly with physical **Quanser QUBE-Servo 3** hardware through **QUARC** for sensor interfacing, signal filtering, real-time controller execution, and closed-loop performance evaluation.
-- **Autonomous Vehicle Control (QCar):** Implemented a PID controller for longitudinal speed control and a Stanley controller for lateral path tracking on the Quanser QCar platform.
 
 ## Repository Structure
 
